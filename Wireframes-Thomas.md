@@ -1,0 +1,8 @@
+![20240515_133633](https://github.com/BaloeDB/Rooster/assets/9382586/d1e26cd3-15d0-4cd9-acb0-244db6ff1065)
+![20240515_133719](https://github.com/BaloeDB/Rooster/assets/9382586/110528b0-0bc8-4e9d-adb7-dedfb5548f42)
+![20240515_133656](https://github.com/BaloeDB/Rooster/assets/9382586/900e8484-4ba4-420b-9e21-639a926565e2)
+![20240515_133706](https://github.com/BaloeDB/Rooster/assets/9382586/7432b9a7-cca6-4c33-911b-4ad86230d10d)
+![20240515_133649](https://github.com/BaloeDB/Rooster/assets/9382586/32c01e1c-fca1-4f8e-b457-589096b7321c)
+![20240515_133712](https://github.com/BaloeDB/Rooster/assets/9382586/08afc609-e05e-4787-b067-7cc3bce2f60d)
+![20240515_133701](https://github.com/BaloeDB/Rooster/assets/9382586/7c139a01-ef12-4086-9898-6b2ddf132111)
+![20240515_133641](https://github.com/BaloeDB/Rooster/assets/9382586/c30ed9ed-5af6-4d8b-b6af-3ac4b77ded25)
