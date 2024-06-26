@@ -12,7 +12,7 @@
 - Terugkomdag = woensdag
 - Cloud & Cyber altijd in zelfde lokaal ,data & java kunnen lokaal delen
 - Normale groep = 4 dagen les, 2 dagen practicum, 2 dagen theorie
-- Naprogramma = 2 dagen, Terugkomdag = 1
+- Naprogramma = 2 dagen, Terugkomdag = 1 dag
 - Naprogramma = 8 weken
 - Terugkomdag = woensdag
 ## Wubbo Gesprek
