@@ -1,4 +1,5 @@
-Extra aandachtspunten:
+#Notities
+##Extra aandachtspunten:
 - Een aanpassing moet automatisch voor de rest van het rooster doorgevoerd kunnen worden.
 - Elk lokaal heeft een maximum capaciteit. Hier moet het rooster rekening mee houden als het de groepen verdeelt over de lokalen.
 - Vanwege capaciteit kan er ook geen rekening gehouden worden met preferred classrooms, dus deze functie is niet gewenst.
@@ -9,7 +10,7 @@ Extra aandachtspunten:
 - Vakanties moeten per groep uitgekaderd kunnen worden. Dit moet handmatig aangegeven worden omdat je er niet vanuit kunt gaan dat het elke x weken is.
 - Het zou gewenst zijn als op het rooster aangegeven staat wanneer een examen wordt gehouden.
 
-Kaders:
+##Kaders:
 - Chantal maakt nu 2x per jaar een eerste inschatting van een rooster voor het komende halfjaar, die vervolgens regelmatig aangepast moet worden.
 - De periode die een eerste, tweede en derde opleidingsfase duren wordt vaak aangepast, dus bij het aanmaken van een nieuwe groep kan het aantal weken dat deze fases duren pas aangegeven worden.
 
