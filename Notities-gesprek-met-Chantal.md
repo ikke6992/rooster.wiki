@@ -1,5 +1,5 @@
 Extra aandachtspunten:
-- Een aanpassing moet automatisch voor de rest van het rooster doorgevoerd kunnen worden
+- Een aanpassing moet automatisch voor de rest van het rooster doorgevoerd kunnen worden.
 - Elk lokaal heeft een maximum capaciteit. Hier moet het rooster rekening mee houden als het de groepen verdeelt over de lokalen.
 - Vanwege capaciteit kan er ook geen rekening gehouden worden met preferred classrooms, dus deze functie is niet gewenst.
 - Het zou gewaardeerd worden als feestdagen automatisch vrije dagen zijn.
