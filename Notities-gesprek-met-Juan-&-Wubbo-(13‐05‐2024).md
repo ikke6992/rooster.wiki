@@ -2,7 +2,7 @@
 ## Juan Gesprek
 - 6 lokalen
 - Lokaal 1 = cloud, Lokaal 2 = data, lokaal 3 = cyber, lokaal 5 = java
-- Lokaal 4/6 = naprogramma & terugkomers & self-studie
+- Lokaal 4/6 = naprogramma & terugkomers & zelfstudie
 - 1 Cloud groep
 - 1 Cyber groep
 - 1-2 Data groepen
