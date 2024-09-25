@@ -6,6 +6,7 @@
 
 # New project backlog items
 
+* Show exams on the schedule
 * Admin should be able to see which scheduling updates have been successful and which haven't
 * Archiving groups that no longer have lessons
 * Styling view groups/teachers/free days pages
